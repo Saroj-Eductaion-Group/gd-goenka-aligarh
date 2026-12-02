@@ -49,10 +49,18 @@
   },
   {
     "name": "Mrs. Soniya Jain",
-    "image": "https://storage.googleapis.com/gd-goenka-school.appspot.com/faculty/1743241511924-WhatsApp Image 2025-03-29 at 3.08.03 PM.jpeg"
+    "image": "https://res.cloudinary.com/dsudqlnml/image/upload/v1796211632/gd-goenka/faculty/SoniyaJain_v3.jpg"
   },
   {
     "name": "Ms. Nancy Maheshwari",
-    "image": "https://storage.googleapis.com/gd-goenka-school.appspot.com/faculty/1743241424876-WhatsApp Image 2025-03-29 at 3.08.01 PM.jpeg"
+    "image": "https://res.cloudinary.com/dsudqlnml/image/upload/v1796211631/gd-goenka/faculty/NancyMaheshwari_v3.jpg"
+  },
+  {
+    "name": "Ms. Muskan Gupta",
+    "image": "https://res.cloudinary.com/dsudqlnml/image/upload/v1796211630/gd-goenka/faculty/MuskanGupta_v3.jpg"
+  },
+  {
+    "name": "Mr. Tanveer Hussain",
+    "image": "https://res.cloudinary.com/dsudqlnml/image/upload/v1796211635/gd-goenka/faculty/TanveerHussain_v3.jpg"
   }
 ]
