@@ -272,7 +272,7 @@ const Newsletters = () => {
 
         {/* 3. Academic Calendar */}
         <li className="list-none">
-          <a href="/pdfs/Calendar2026-27.pdf#toolbar=0&navpanes=0&scrollbar=0" target="_blank" rel="noopener noreferrer"
+          <a href="/pdfs/Calendar2026-27.pdf?v=2026-12#toolbar=0&navpanes=0&scrollbar=0" target="_blank" rel="noopener noreferrer"
             className="block p-3 rounded-lg bg-[#2a3c7e] text-white hover:bg-blue-800 transition-colors duration-200">
             <div className="flex items-center space-x-2">
               {svgIcon(calIcon)}

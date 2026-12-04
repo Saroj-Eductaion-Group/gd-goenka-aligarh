@@ -105,7 +105,7 @@ function Header1() {
             >
               {/* NEW MENUS */}
               <a
-                href="/pdfs/Calendar2026-27.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                href="/pdfs/Calendar2026-27.pdf?v=2026-12#toolbar=0&navpanes=0&scrollbar=0"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -776,7 +776,7 @@ function Header1() {
             <AccordionDetails>
               <ul className="mt-[-16px]">
                 <a
-                  href="/pdfs/Calendar2026-27.pdf#toolbar=0&navpanes=0&scrollbar=0"
+                  href="/pdfs/Calendar2026-27.pdf?v=2026-12#toolbar=0&navpanes=0&scrollbar=0"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
